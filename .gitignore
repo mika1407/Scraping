@@ -1,0 +1,16 @@
+# Ympäristömuuttujat ja salaisuudet (ÄLÄ KOSKAAN LAITA GITHUBIIN)
+.env
+
+# Node.js riippuvuudet (Nämä ovat valtavia kansioita, jotka jokainen asentaa itse komennolla npm i)
+node_modules/
+
+# Ladatut videot ja mediatiedostot (Et halua tukkia GitHubia isoilla mp4-tiedostoilla)
+downloads/
+
+# Lokitiedostot (Virhelokit yms.)
+*.log
+npm-debug.log*
+
+# Käyttöjärjestelmän omat piilotiedostot
+.DS_Store
+Thumbs.db
